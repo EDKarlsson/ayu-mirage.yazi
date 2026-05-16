@@ -2,30 +2,21 @@
 
 # : Manager {{{
 
-[manager]
+[mgr]
 cwd = { fg = "#1c212b" }
-
-# Hovered
-hovered         = { reversed = true }
-preview_hovered = { underline = true }
 
 # Find
 find_keyword  = { fg = "#24ffb6", bold = true, italic = true, underline = true }
-find_position = { fg = "#b8cfe680", bg = "reset", bold = true, italic = true }
+find_position = { fg = "#b8cfe6", bg = "reset", bold = true, italic = true }
 
 # Marker
-marker_copied   = { fg = "#409fff40", bg = "#409fff40" }
+marker_copied   = { fg = "#409fff", bg = "#409fff" }
 marker_cut      = { fg = "#ff246d", bg = "#ff246d" }
 marker_marked   = { fg = "#1c212b", bg = "#1c212b" }
 marker_selected = { fg = "#24ffb6", bg = "#24ffb6" }
 
-# Tab
-tab_active   = { reversed = true }
-tab_inactive = {}
-tab_width    = 1
-
 # Count
-count_copied   = { fg = "#cccac2", bg = "#409fff40" }
+count_copied   = { fg = "#cccac2", bg = "#409fff" }
 count_cut      = { fg = "#cccac2", bg = "#ff246d" }
 count_selected = { fg = "#cccac2", bg = "#24ffb6" }
 
@@ -36,20 +27,29 @@ border_style  = { fg = "#171b24" }
 # : }}}
 
 
+# : Tabs {{{
+
+[tabs]
+active   = { reversed = true }
+inactive = {}
+
+# : }}}
+
+
 # : Mode {{{
 
 [mode]
 
 normal_main = { fg = "#cccac2", bg = "#242936", bold = true }
-normal_alt  = { fg = "#242936", bg = "#b8cfe680" }
+normal_alt  = { fg = "#242936", bg = "#b8cfe6" }
 
 # Select mode
-select_main = { fg = "#cccac2", bg = "#409fff40", bold = true }
-select_alt  = { fg = "#409fff40", bg = "#b8cfe680" }
+select_main = { fg = "#cccac2", bg = "#409fff", bold = true }
+select_alt  = { fg = "#409fff", bg = "#b8cfe6" }
 
 # Unset mode
 unset_main = { fg = "#cccac2", bg = "#242936", bold = true }
-unset_alt  = { fg = "#242936", bg = "#b8cfe680" }
+unset_alt  = { fg = "#242936", bg = "#b8cfe6" }
 
 # : }}}
 
@@ -57,8 +57,8 @@ unset_alt  = { fg = "#242936", bg = "#b8cfe680" }
 # : Status bar {{{
 
 [status]
-separator_open  = ""
-separator_close = ""
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
 
 # Progress
 progress_label  = { fg = "#ffffff", bold = true }
@@ -70,19 +70,7 @@ perm_sep   = { fg = "#171b24" }
 perm_type  = { fg = "#242936" }
 perm_read  = { fg = "#24ffb6" }
 perm_write = { fg = "#ff246d" }
-perm_exec  = { fg = "#409fff40" }
-
-# TODO: -- remove these once Yazi 0.4 gets released
-separator_style = { fg = "#b8cfe680", bg = "#b8cfe680" }
-mode_normal     = { fg = "#cccac2", bg = "#242936", bold = true }
-mode_select     = { fg = "#cccac2", bg = "#409fff40", bold = true }
-mode_unset      = { fg = "#cccac2", bg = "#242936", bold = true }
-permissions_t   = { fg = "#242936" }
-permissions_r   = { fg = "#24ffb6" }
-permissions_w   = { fg = "#ff246d" }
-permissions_x   = { fg = "#409fff40" }
-permissions_s   = { fg = "#171b24" }
-# TODO: remove these once Yazi 0.4 gets released --
+perm_exec  = { fg = "#409fff" }
 
 # : }}}
 
@@ -91,15 +79,8 @@ permissions_s   = { fg = "#171b24" }
 
 [pick]
 border   = { fg = "#242936" }
-active   = { fg = "#b8cfe680", bold = true }
+active   = { fg = "#b8cfe6", bold = true }
 inactive = {}
-
-# TODO: -- remove these once Yazi 0.4 gets released
-[select]
-border   = { fg = "#242936" }
-active   = { fg = "#b8cfe680", bold = true }
-inactive = {}
-# TODO: remove these once Yazi 0.4 gets released --
 
 # : }}}
 
@@ -117,7 +98,7 @@ selected = { reversed = true }
 
 # : Completion {{{
 
-[completion]
+[cmp]
 border = { fg = "#242936" }
 
 # : }}}
@@ -128,7 +109,7 @@ border = { fg = "#242936" }
 [tasks]
 border  = { fg = "#242936" }
 title   = {}
-hovered = { fg = "#b8cfe680", underline = true }
+hovered = { fg = "#b8cfe6", underline = true }
 
 # : }}}
 
@@ -136,12 +117,12 @@ hovered = { fg = "#b8cfe680", underline = true }
 # : Which {{{
 
 [which]
-mask            = { bg = "#b8cfe680" }
+mask            = { bg = "#b8cfe6" }
 cand            = { fg = "#1c212b" }
 rest            = { fg = "#707a8c" }
-desc            = { fg = "#b8cfe680" }
+desc            = { fg = "#b8cfe6" }
 separator       = "  "
-separator_style = { fg = "#b8cfe680" }
+separator_style = { fg = "#b8cfe6" }
 
 # : }}}
 
@@ -150,9 +131,9 @@ separator_style = { fg = "#b8cfe680" }
 
 [help]
 on      = { fg = "#1c212b" }
-run     = { fg = "#b8cfe680" }
+run     = { fg = "#b8cfe6" }
 hovered = { reversed = true, bold = true }
-footer  = { fg = "#b8cfe680", bg = "#242936" }
+footer  = { fg = "#b8cfe6", bg = "#242936" }
 
 # : }}}
 
@@ -160,7 +141,7 @@ footer  = { fg = "#b8cfe680", bg = "#242936" }
 # : Notify {{{
 
 [notify]
-title_info  = { fg = "#409fff40" }
+title_info  = { fg = "#409fff" }
 title_warn  = { fg = "#24ffb6" }
 title_error = { fg = "#ff246d" }
 
@@ -179,15 +160,15 @@ rules = [
 	{ mime = "{audio,video}/*", fg = "#24ffb6" },
 
 	# Archives
-	{ mime = "application/*zip", fg = "#b8cfe680" },
-	{ mime = "application/x-{tar,bzip*,7z-compressed,xz,rar}", fg = "#b8cfe680" },
+	{ mime = "application/*zip", fg = "#b8cfe6" },
+	{ mime = "application/x-{tar,bzip*,7z-compressed,xz,rar}", fg = "#b8cfe6" },
 
 	# Documents
-	{ mime = "application/{pdf,doc,rtf}", fg = "#409fff40" },
+	{ mime = "application/{pdf,doc,rtf}", fg = "#409fff" },
 
 	# Fallback
-	{ name = "*", fg = "#242936" },
-	{ name = "*/", fg = "#242936" }
+	{ url = "*", fg = "#242936" },
+	{ url = "*/", fg = "#242936" }
 ]
 
 # : }}}
